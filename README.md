@@ -1,0 +1,2 @@
+The DataCo Supply Chain dataset contains transactional records of orders, products, customers, shipping details, and financial metrics (sales, profit, discounts). It reflects end-to-end supply chain operations and is often used for predictive analytics and demand forecasting.
+The project focused on building a forecasting model using this dataset to predict future trends (e.g., sales, demand, or delivery times). Data preprocessing, exploratory analysis, and model building were carried out to generate insights that can help optimize supply chain decision-making.
